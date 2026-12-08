@@ -1,7 +1,7 @@
 # UK DMCC Act 2024 — Shopify Subscription Compliance Checklist (2027)
 
 [![Licence: MIT](https://img.shields.io/badge/Licence-MIT-10B981.svg)](LICENSE)
-[![Last Reviewed](https://img.shields.io/badge/Last%20Reviewed-7%20Dec%202026-0B1F3A.svg)](CHANGELOG.md)
+[![Last Reviewed](https://img.shields.io/badge/Last%20Reviewed-8%20Dec%202026-0B1F3A.svg)](CHANGELOG.md)
 [![UK DMCC Part 4 Ch. 2](https://img.shields.io/badge/UK%20DMCC-Part%204%20Ch.%202%20(ss.254--281)-blue.svg)](https://www.legislation.gov.uk/ukpga/2024/13/part/4/chapter/2/enacted)
 
 An open-source, engineering-first operational checklist and platform gap reference for **UK Shopify & Shopify Plus merchants, retention teams, and agencies** preparing for the **UK Digital Markets, Competition and Consumers (DMCC) Act 2024 (Part 4, Chapter 2)** and the **Draft Consumer Subscription Contracts (Cancellation and Information) Regulations 2026**.
@@ -12,18 +12,18 @@ An open-source, engineering-first operational checklist and platform gap referen
 
 ---
 
-## 2026 UK Empirical Benchmark Snapshot (499 Live UK Ltd Stores Audited)
+## 2026 UK Empirical Benchmark Snapshot (998 Live UK Ltd Stores Audited)
 
-On **7 December 2026** (25 days before the scheduled 1 January 2027 commencement), we ran an anonymised, zero-personal-data public-storefront audit across **500 verified UK Ltd/LLP Shopify subscription merchants** running **Recharge (412), Appstle (68), Loop (12), or Skio (7) alongside Klaviyo** (**499 live-scanned**; 1 password-protected excluded). Full methodology, limitations, and 9-vertical tables are published in the [2026 UK Shopify Subscription DMCC Benchmark Report](https://submandate.com/guides/uk-shopify-dmcc-benchmark-2026):
+On **7 December 2026** (25 days before the scheduled 1 January 2027 commencement), we ran an anonymised, zero-personal-data public-storefront audit across **1,000 verified UK Ltd/LLP Shopify subscription merchants** running **12 subscription stacks** (led by **Recharge 412, Appstle 245, Seal 125, Loop 63, Skio 35, Native 31, Bold 29, Recurpay 18, Subi 16**) alongside **Klaviyo** (**998 live-scanned**; 2 password-protected excluded, 0 WAF blocks). Full methodology, limitations, 12-stack matrix, and 14-vertical tables are published in the [2026 UK Shopify Subscription DMCC Benchmark Report](https://submandate.com/guides/uk-shopify-dmcc-benchmark-2026):
 
-| Public Storefront / Policy Signal Checked | Prevalence Across 499 UK Ltd Stores | Statutory Hook |
+| Public Storefront / Policy Signal Checked | Prevalence Across 998 UK Ltd Stores | Statutory Hook |
 | :--- | :---: | :--- |
-| Native `/policies/subscription-policy` returned HTTP 404 or empty | **50.3%** (251 / 499) | DMCC s.256 |
-| Standard public policies omitted explicit UK renewal / post-trial 14-day cooling-off text | **100.0%** (499 / 499) | DMCC ss.264–268 |
-| No public renewal reminder timing language (despite 100% running Klaviyo) | **98.4%** (491 / 499) | DMCC ss.258–259 |
-| No upfront clause stating who bears return postage on physical cooling-off cancellations | **79.6%** (397 / 499) | Pre-Contract Trap |
-| No visible homepage/footer `"Manage Subscription"` or online exit link | **73.1%** (365 / 499) | DMCC s.260 |
-| Overall public-signal score Grade D or F (`< 55 / 100`; mean `18.9 / 100`) | **99.2%** (495 / 499) | Combined Public Signals |
+| Native `/policies/subscription-policy` returned HTTP 404 or empty | **51.8%** (517 / 998) | DMCC s.256 |
+| Standard public policies omitted explicit UK renewal / post-trial 14-day cooling-off text | **100.0%** (998 / 998) | DMCC ss.264–268 |
+| No public renewal reminder timing language (despite 100% running Klaviyo) | **98.0%** (978 / 998) | DMCC ss.258–259 |
+| No upfront clause stating who bears return postage on physical cooling-off cancellations | **80.9%** (807 / 998) | Pre-Contract Trap |
+| No visible homepage/footer `"Manage Subscription"` or online exit link | **78.6%** (784 / 998) | DMCC s.260 |
+| Overall public-signal score Grade D or F (`< 55 / 100`; mean `18.0 / 100`) | **99.1%** (989 / 998) | Combined Public Signals |
 
 *(Scope note: Measures publicly visible Shopify homepage HTML and native `/policies/*` routes only; private backend Klaviyo flows or off-path FAQ pages are not observable in a public scan.)*
 
@@ -31,10 +31,12 @@ On **7 December 2026** (25 days before the scheduled 1 January 2027 commencement
 
 ## Free Zero-Login Browser Tools (No Signup, Zero Customer Personal Data)
 
-- **[Live 3-Second Storefront Scanner & 0–100 Audit](https://submandate.com/audit)** — Paste any public UK Shopify URL to check these exact 6 public signals in real time + score all 10 pillars locally.
+- **[Live 3-Second Storefront Scanner & 0–100 Audit](https://submandate.com/audit)** — Paste any public UK Shopify URL to check these exact 6 public signals in real time, share `?url=<domain>&autorun=1` audit links, print clean A4 PDF reports, and score all 10 pillars locally.
+- **[Free 5-Notice UK DMCC Template Generator (35 Templates)](https://submandate.com/templates)** — Generate store-personalised copy-paste templates across **Klaviyo, Shopify Flow, Shopify Email, Recharge, Appstle, Loop & Skio** (`ss.258`, `259`, `261`, `266`) with `.txt`/`.json` local downloads.
 - **[Free UK DMCC Checkout Policy Starter Template](https://submandate.com/guides/uk-dmcc-checkout-policy-template-2027)** — Interactive copy-paste starter for *Shopify Settings → Policies → Purchase options cancellation policy* (works beside the Pay button and Shop Pay on Basic, Advanced & Plus).
 - **[14-Day Cooling-Off Refund Calculator](https://submandate.com/calculator)** — Exact GBP math across Physical Goods (standard UK delivery cap & return clock), Digital Content (non-waivable renewal cooling-off), and Ongoing Services.
 - **[Client-Side WebCrypto SHA-256 Verifier](https://submandate.com/verify)** — 100% browser-local RFC-8785 canonical JSON hash-chain and compliance evidence PDF verifier (`0` uploads).
+- **[1-Page Agency CTO & DPO InfoSec Architecture Brief (PDF)](https://submandate.com/submandate-agency-infosec-brief.pdf)** — Documents all 5 granted Level-0 scopes, excluded customer PII scopes, WEUR D1 encryption, and GDPR webhook erasure.
 
 ---
 
