@@ -2,6 +2,13 @@
 
 All notable updates to the **UK DMCC Act 2024 Shopify Subscription Compliance Checklist** are documented in this file.
 
+## [2026-12-08] — Expanded 998-Store Benchmark & Free Browser Tools Update
+### Changed
+- Scaled the empirical UK Shopify subscription benchmark summary from `499` to **`998` live-scanned UK Ltd stores** across **12 subscription stacks** (`Recharge 412`, `Appstle 245`, `Seal 125`, `Loop 63`, `Skio 35`, `Native 31`, `Bold 29`, `Recurpay 18`, `Subi 16`) & **14 UK DTC verticals** (`51.8%` missing `/policies/subscription-policy`, `100.0%` omitting renewal cooling-off, `98.0%` missing reminder language, `80.9%` missing return postage clause, `78.6%` missing footer exit link, `99.1%` Grade D/F, mean `18.0 / 100`).
+
+### Added
+- Links to the free browser-local **[5-Notice UK DMCC Template Generator (35 templates)](https://submandate.com/templates)** and the **[1-Page Agency CTO & DPO InfoSec Architecture Brief (PDF)](https://submandate.com/submandate-agency-infosec-brief.pdf)**, plus `?url=<domain>&autorun=1` & print-to-PDF audit capabilities.
+
 ## [2026-12-07] — Empirical UK Benchmark & Parliamentary Status Update
 ### Added
 - **2026 UK Shopify Subscription Benchmark Study** summary based on our anonymised public-storefront audit of UK Ltd Shopify subscription brands ahead of 1 January 2027 ([full report](https://submandate.com/guides/uk-shopify-dmcc-benchmark-2026)).
