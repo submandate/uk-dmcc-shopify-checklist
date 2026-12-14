@@ -1,12 +1,15 @@
 # UK DMCC Act 2024 — Shopify Subscription Compliance Checklist (2027)
 
 [![Licence: MIT](https://img.shields.io/badge/Licence-MIT-10B981.svg)](LICENSE)
-[![Last Reviewed](https://img.shields.io/badge/Last%20Reviewed-8%20Dec%202026-0B1F3A.svg)](CHANGELOG.md)
-[![UK DMCC Part 4 Ch. 2](https://img.shields.io/badge/UK%20DMCC-Part%204%20Ch.%202%20(ss.254--281)-blue.svg)](https://www.legislation.gov.uk/ukpga/2024/13/part/4/chapter/2/enacted)
+[![Shopify App Store](https://img.shields.io/badge/Shopify%20App%20Store-Live%20(14--Day%20Free%20Trial)-95BF47.svg)](https://apps.shopify.com/submandate-uk-dmcc-compliance)
+[![Last Reviewed](https://img.shields.io/badge/Last%20Reviewed-14%20Dec%202026-0B1F3A.svg)](CHANGELOG.md)
+[![UK DMCC Part 4 Ch. 2](https://img.shields.io/badge/UK%20DMCC-SI%202026%2F1275%20%C2%B7%201%20Jan%202027-blue.svg)](https://www.legislation.gov.uk/ukpga/2024/13/part/4/chapter/2/enacted)
 
-An open-source, engineering-first operational checklist and platform gap reference for **UK Shopify & Shopify Plus merchants, retention teams, and agencies** preparing for the **UK Digital Markets, Competition and Consumers (DMCC) Act 2024 (Part 4, Chapter 2)** and the **Draft Consumer Subscription Contracts (Cancellation and Information) Regulations 2026**.
+An open-source, engineering-first operational checklist and platform gap reference for **UK Shopify & Shopify Plus merchants, retention teams, and agencies** preparing for the **UK Digital Markets, Competition and Consumers (DMCC) Act 2024 (Part 4, Chapter 2)** and the **Consumer Subscription Contracts (Cancellation and Information) Regulations 2026 (`SI 2026 No. 1275`)**.
 
-> **Legislation Status (Checked 7 December 2026):** Primary legislation ([DMCC Act 2024, Part 4, Chapter 2, ss.254–281](https://www.legislation.gov.uk/ukpga/2024/13/part/4/chapter/2/enacted)) is enacted. The secondary rules (*Draft Consumer Subscription Contracts (Cancellation and Information) Regulations 2026*, laid 19 October 2026; House of Commons Committee debate 23 November 2026) remain draft regulations scheduled to apply to **new UK consumer subscription contracts entered into on or after 1 January 2027**, subject to final Parliamentary approval. Direct CMA enforcement carries statutory maximum civil penalties up to **£300,000 or 10% of global turnover, whichever is higher**.
+> **Legislation Status (Verified 14 December 2026):** Primary legislation ([DMCC Act 2024, Part 4, Chapter 2, ss.254–281](https://www.legislation.gov.uk/ukpga/2024/13/part/4/chapter/2/enacted)) is enacted, and the secondary **Consumer Subscription Contracts (Cancellation and Information) Regulations 2026 (`SI 2026 No. 1275`)** were formally **made on 3 December 2026** and come into force on **1 January 2027** with **zero statutory grace period** for new UK consumer subscription contracts. Direct CMA enforcement carries statutory maximum civil penalties up to **£300,000 or 10% of global turnover, whichever is higher**.
+>
+> **Shopify App Now Live:** Want automated PDP/Cart/Plus Checkout pre-contract boxes, a zero-login Guest Easy-Exit Hub, 35 reminder templates, and SHA-256 CMA inspection PDF dossiers (strict Level 0 Zero-PII, 5 non-PII scopes)? **[Install SubMandate on the Shopify App Store](https://apps.shopify.com/submandate-uk-dmcc-compliance)** *(Free Audit tier + 14-day free trial on Standard/Plus; $0 forever on Partner dev stores)*.
 >
 > **Non-Legal-Advice Notice:** This repository provides operational engineering documentation and public-signal reference benchmarks maintained by [SubMandate](https://submandate.com) (Julian Tryszczyla, Independent Software Developer, London, UK). It is not formal UK legal advice.
 

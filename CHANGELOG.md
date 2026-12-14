@@ -2,6 +2,13 @@
 
 All notable updates to the **UK DMCC Act 2024 Shopify Subscription Compliance Checklist** are documented in this file.
 
+## [2026-12-14] — `SI 2026 No. 1275` Made-Law Update & Shopify App Store Launch
+### Changed
+- Updated legislative status from draft regulations to enacted secondary law: **Consumer Subscription Contracts (Cancellation and Information) Regulations 2026 (`SI 2026 No. 1275`)**, formally made **3 December 2026** and entering force **1 January 2027** with zero statutory grace period for new UK consumer subscription contracts.
+
+### Added
+- Added live Shopify App Store listing badge & link for **[SubMandate: UK DMCC Compliance](https://apps.shopify.com/submandate-uk-dmcc-compliance)** (published 14 December 2026 — Free Audit tier, 14-day free trial on Standard/Plus, strict Level 0 Zero-PII).
+
 ## [2026-12-08] — Expanded 998-Store Benchmark & Free Browser Tools Update
 ### Changed
 - Scaled the empirical UK Shopify subscription benchmark summary from `499` to **`998` live-scanned UK Ltd stores** across **12 subscription stacks** (`Recharge 412`, `Appstle 245`, `Seal 125`, `Loop 63`, `Skio 35`, `Native 31`, `Bold 29`, `Recurpay 18`, `Subi 16`) & **14 UK DTC verticals** (`51.8%` missing `/policies/subscription-policy`, `100.0%` omitting renewal cooling-off, `98.0%` missing reminder language, `80.9%` missing return postage clause, `78.6%` missing footer exit link, `99.1%` Grade D/F, mean `18.0 / 100`).
