@@ -2,16 +2,24 @@
 
 [![Licence: MIT](https://img.shields.io/badge/Licence-MIT-10B981.svg)](LICENSE)
 [![Shopify App Store](https://img.shields.io/badge/Shopify%20App%20Store-Live%20(14--Day%20Free%20Trial)-95BF47.svg)](https://apps.shopify.com/submandate-uk-dmcc-compliance)
-[![Last Reviewed](https://img.shields.io/badge/Last%20Reviewed-14%20Dec%202026-0B1F3A.svg)](CHANGELOG.md)
+[![Last Reviewed](https://img.shields.io/badge/Last%20Reviewed-16%20Dec%202026-0B1F3A.svg)](CHANGELOG.md)
 [![UK DMCC Part 4 Ch. 2](https://img.shields.io/badge/UK%20DMCC-SI%202026%2F1275%20%C2%B7%201%20Jan%202027-blue.svg)](https://www.legislation.gov.uk/ukpga/2024/13/part/4/chapter/2/enacted)
 
 An open-source, engineering-first operational checklist and platform gap reference for **UK Shopify & Shopify Plus merchants, retention teams, and agencies** preparing for the **UK Digital Markets, Competition and Consumers (DMCC) Act 2024 (Part 4, Chapter 2)** and the **Consumer Subscription Contracts (Cancellation and Information) Regulations 2026 (`SI 2026 No. 1275`)**.
 
-> **Legislation Status (Verified 14 December 2026):** Primary legislation ([DMCC Act 2024, Part 4, Chapter 2, ss.254–281](https://www.legislation.gov.uk/ukpga/2024/13/part/4/chapter/2/enacted)) is enacted, and the secondary **Consumer Subscription Contracts (Cancellation and Information) Regulations 2026 (`SI 2026 No. 1275`)** were formally **made on 3 December 2026** and come into force on **1 January 2027** with **zero statutory grace period** for new UK consumer subscription contracts. Direct CMA enforcement carries statutory maximum civil penalties up to **£300,000 or 10% of global turnover, whichever is higher**.
+> **Legislation Status (Verified 16 December 2026):** Primary legislation ([DMCC Act 2024, Part 4, Chapter 2, ss.254–281](https://www.legislation.gov.uk/ukpga/2024/13/part/4/chapter/2/enacted)) is enacted, and the secondary **Consumer Subscription Contracts (Cancellation and Information) Regulations 2026 (`SI 2026 No. 1275`)** were formally **made on 3 December 2026** and come into force on **1 January 2027**. Applies to **new qualifying UK consumer (B2C) subscription contracts entered into on or after 1 January 2027** (including auto-converting free trials and introductory discount plans; pre-2027 legacy contracts are not retrospectively converted and ordinary B2B contracts sit outside consumer scope). Direct CMA enforcement carries statutory maximum civil penalties up to **£300,000 or 10% of global turnover, whichever is higher**.
 >
 > **Shopify App Now Live:** Want automated PDP/Cart/Plus Checkout pre-contract boxes, a zero-login Guest Easy-Exit Hub, 35 reminder templates, and SHA-256 CMA inspection PDF dossiers (strict Level 0 Zero-PII, 5 non-PII scopes)? **[Install SubMandate on the Shopify App Store](https://apps.shopify.com/submandate-uk-dmcc-compliance)** *(Free Audit tier + 14-day free trial on Standard/Plus; $0 forever on Partner dev stores)*.
 >
 > **Non-Legal-Advice Notice:** This repository provides operational engineering documentation and public-signal reference benchmarks maintained by [SubMandate](https://submandate.com) (Julian Tryszczyla, Independent Software Developer, London, UK). It is not formal UK legal advice.
+
+## 30-Second Quick Start (UK Merchants & Agencies)
+
+| Goal | Action (Zero Customer PII) | Time |
+| :--- | :--- | :---: |
+| **1. Check a live UK store now** | Run our zero-login public storefront scan at [`submandate.com/audit`](https://submandate.com/audit) (`?url=yourstore.co.uk&autorun=1`) | **3 sec** |
+| **2. Fix native Checkout Policy manually** | Copy store-tailored Schedule 23 wording from [`uk-dmcc-checkout-policy-template-2027`](https://submandate.com/guides/uk-dmcc-checkout-policy-template-2027) | **2 min** |
+| **3. Automate PDP, Easy-Exit Hub & SHA-256 Proof** | Install **[SubMandate on the Shopify App Store](https://apps.shopify.com/submandate-uk-dmcc-compliance)** *(Free Audit tier + 14-day free trial; $0 forever on Partner dev stores)* | **10 min** |
 
 ---
 
@@ -29,6 +37,20 @@ On **7 December 2026** (25 days before the scheduled 1 January 2027 commencement
 | Overall public-signal score Grade D or F (`< 55 / 100`; mean `18.0 / 100`) | **99.1%** (989 / 998) | Combined Public Signals |
 
 *(Scope note: Measures publicly visible Shopify homepage HTML and native `/policies/*` routes only; private backend Klaviyo flows or off-path FAQ pages are not observable in a public scan.)*
+
+### Per-Stack Readiness & Setup Guides (From the `n = 998` UK Study)
+
+| Billing Stack | Audited (`n`) | Mean Score | Missing Native Policy | Dedicated UK DMCC Guide |
+| :--- | :---: | :---: | :---: | :--- |
+| **Recharge** | 412 | `18.9 / 100` | `50.2%` | [Recharge UK DMCC Guide](https://submandate.com/guides/recharge-uk-dmcc) |
+| **Appstle** | 245 | `18.9 / 100` | `49.4%` | [Appstle UK DMCC Guide](https://submandate.com/guides/appstle-uk-dmcc) |
+| **Seal Subscriptions** | 125 | `15.0 / 100` | `60.0%` | [Seal Subscriptions UK DMCC Guide](https://submandate.com/guides/seal-uk-dmcc) |
+| **Loop Subscriptions** | 63 | `22.6 / 100` | `39.7%` | [Loop Subscriptions UK DMCC Guide](https://submandate.com/guides/loop-uk-dmcc) |
+| **Skio** | 35 | `16.1 / 100` | `40.0%` | [Skio UK DMCC Guide](https://submandate.com/guides/skio-uk-dmcc) |
+| **Shopify Subscriptions (Native)** | 31 | `9.5 / 100` | `74.2%` | [Shopify Native Subscriptions UK DMCC Guide](https://submandate.com/guides/shopify-subscriptions-app-uk-dmcc) |
+| **Bold Subscriptions** | 29 | `14.9 / 100` | `62.1%` | [Bold Subscriptions UK DMCC Guide](https://submandate.com/guides/bold-uk-dmcc) |
+
+> **Upcoming Open Dataset (`2 January 2027`):** Star or watch this repository for our **Day-1 Enforcement Re-Scan** of the exact same `n = 998` UK Ltd cohort measuring real 25-day remediation rates across Recharge, Appstle, Seal, Loop, Skio, Bold, and Shopify Native.
 
 ---
 
@@ -80,6 +102,17 @@ On **7 December 2026** (25 days before the scheduled 1 January 2027 commencement
 | 5 | End-of-Contract Cancellation Confirmation | `s.261` | Transactional | Subscription Cancelled event (immediate durable-medium receipt) |
 
 Full implementation blueprint: [Klaviyo UK DMCC Reminder Flows Guide (2027)](https://submandate.com/guides/klaviyo-uk-dmcc-reminder-flows-2027).
+
+---
+
+## SubMandate Security Posture (For Agency CTOs & UK DPOs)
+
+| Category | Exact Scopes / Architecture |
+| :--- | :--- |
+| **Granted Shopify Scopes (5 Non-PII Only)** | `read_products`, `read_themes`, `read_legal_policies`, `read_shipping`, `write_app_proxy` |
+| **Explicitly Excluded PII Scopes** | Zero `read_customers`, zero `write_customers`, zero `read_orders`, zero payment/card tokens |
+| **Runtime Data & Edge Hosting** | Shop-level metafield (`$app:submandate.compliance_config`) + Cloudflare Workers/D1 (`WEUR`) |
+| **Continuous Anti-Drift & Proof** | Weekly automated compliance drift watch + monthly SHA-256 hash-chained proof snapshots |
 
 ---
 
